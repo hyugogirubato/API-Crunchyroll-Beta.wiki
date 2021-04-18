@@ -5,7 +5,7 @@ Welcome to the crunchyroll-api wiki!
 * [Accounts (Me)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Me))
 * [Accounts (Profile)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Profile))
 * [Subscriptions](https://github.com/hyugogirubato/crunchyroll-api/wiki/Subscriptions)
-* Index
+* [Index](https://github.com/hyugogirubato/crunchyroll-api/wiki/Index)
 * Series
 * Seasons
 * Episodes
