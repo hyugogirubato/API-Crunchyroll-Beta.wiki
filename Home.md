@@ -2,7 +2,7 @@ Welcome to the crunchyroll-api wiki!
 
 ## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
 * [Token](https://github.com/hyugogirubato/crunchyroll-api/wiki/Token)
-* [Accounts (Me)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Account-(Me))
+* [Accounts (Me)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Me))
 * [Accounts (Profile)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Profile))
 * Subscriptions
 * Index
