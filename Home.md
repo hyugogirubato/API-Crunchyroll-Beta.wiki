@@ -22,6 +22,6 @@ Welcome to the crunchyroll-api wiki!
 * [News feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/News-feed)
 * [Curated feeds](https://github.com/hyugogirubato/crunchyroll-api/wiki/Curated-feeds)
 * [Tenant categories](https://github.com/hyugogirubato/crunchyroll-api/wiki/Tenant-categories)
-* Season list
+* [Season list](https://github.com/hyugogirubato/crunchyroll-api/wiki/Season-list)
 * Search
 
