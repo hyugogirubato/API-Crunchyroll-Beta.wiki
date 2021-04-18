@@ -10,6 +10,7 @@ Requires a Bearer type authorization.
 ## Arguments
 ### start
 ### n
+The limit.
 ### locale
 
 ## Response
