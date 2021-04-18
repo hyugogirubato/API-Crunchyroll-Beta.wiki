@@ -12,7 +12,7 @@ Welcome to the crunchyroll-api wiki!
 * [Similar to](https://github.com/hyugogirubato/crunchyroll-api/wiki/Similar-to)
 * [Up next series](https://github.com/hyugogirubato/crunchyroll-api/wiki/Up-next-series)
 * [Comments](https://github.com/hyugogirubato/crunchyroll-api/wiki/Comments)
-* Browse
+* [Browse](https://github.com/hyugogirubato/crunchyroll-api/wiki/Browse)
 * Watchlist
 * Content reviews
 * Continue watching
