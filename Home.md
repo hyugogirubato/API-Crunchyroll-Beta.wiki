@@ -26,4 +26,4 @@ Welcome to the crunchyroll-api wiki!
 * [Search](https://github.com/hyugogirubato/crunchyroll-api/wiki/Search)
 * [Browse (Index)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Browse-(Index))
 * [Watchlist (Series)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(Series))
-* Sub categories
+* [Sub categories](https://github.com/hyugogirubato/crunchyroll-api/wiki/Sub-categories)
