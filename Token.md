@@ -13,4 +13,12 @@ Requires a Basic type authorization.
 Unknown.
 
 ## Response
-TODO: add response information
+```
+{
+  "access_token": string,
+  "expires_in": integre,
+  "token_type": string,
+  "scope": string,
+  "country": string
+}
+```
