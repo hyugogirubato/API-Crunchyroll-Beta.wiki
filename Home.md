@@ -24,4 +24,4 @@ Welcome to the crunchyroll-api wiki!
 * [Tenant categories](https://github.com/hyugogirubato/crunchyroll-api/wiki/Tenant-categories)
 * [Season list](https://github.com/hyugogirubato/crunchyroll-api/wiki/Season-list)
 * [Search](https://github.com/hyugogirubato/crunchyroll-api/wiki/Search)
-
+* Browse (Index)
