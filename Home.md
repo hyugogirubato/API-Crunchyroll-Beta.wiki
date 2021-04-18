@@ -1,4 +1,4 @@
-Welcome to the crunchyroll-api wiki!
+Welcome to the crunchyroll-api wiki 2021!
 
 ## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
 * [Token](https://github.com/hyugogirubato/crunchyroll-api/wiki/Token)
