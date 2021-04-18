@@ -1,6 +1,6 @@
 Welcome to the crunchyroll-api wiki!
 
-### API
+## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
 * Seasons
 * Episodes
 * Browse
