@@ -1,14 +1,12 @@
 Welcome to the crunchyroll-api wiki!
 
 ## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
-
 * [Token](https://github.com/hyugogirubato/crunchyroll-api/wiki/Token)
 * [Accounts](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts)
 * [Accounts (Profile)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Profile))
 * [Subscriptions](https://github.com/hyugogirubato/crunchyroll-api/wiki/Subscriptions)
 * [Index](https://github.com/hyugogirubato/crunchyroll-api/wiki/Index)
 * [Avatar](https://github.com/hyugogirubato/crunchyroll-api/wiki/Avatar)
-
 * [Series](https://github.com/hyugogirubato/crunchyroll-api/wiki/Series)
 * [Seasons](https://github.com/hyugogirubato/crunchyroll-api/wiki/Seasons)
 * [Episodes](https://github.com/hyugogirubato/crunchyroll-api/wiki/Episodes)
@@ -16,7 +14,6 @@ Welcome to the crunchyroll-api wiki!
 * [Similar to](https://github.com/hyugogirubato/crunchyroll-api/wiki/Similar-to)
 * [Up next series](https://github.com/hyugogirubato/crunchyroll-api/wiki/Up-next-series)
 * [Comments](https://github.com/hyugogirubato/crunchyroll-api/wiki/Comments)
-
 * [Season list](https://github.com/hyugogirubato/crunchyroll-api/wiki/Season-list)
 * [Watchlist (List)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(List))
 * [Watchlist (Series)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(Series))
@@ -31,11 +28,3 @@ Welcome to the crunchyroll-api wiki!
 * [Home feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/Home-feed)
 * [News feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/News-feed)
 * [Curated feeds](https://github.com/hyugogirubato/crunchyroll-api/wiki/Curated-feeds)
-
-
-
-
-
-
-
-
