@@ -1,7 +1,7 @@
 Welcome to the crunchyroll-beta-api wiki!
 
-## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
-* [Token](https://github.com/hyugogirubato/crunchyroll-api/wiki/Token)
+## [Api](https://github.com/hyugogirubato/crunchyroll-beta-api/wiki/Api)
+* [Token](https://github.com/hyugogirubato/crunchyroll-beta-api/wiki/Token)
 * [Accounts](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts)
 * [Accounts (Profile)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Profile))
 * [Subscriptions](https://github.com/hyugogirubato/crunchyroll-api/wiki/Subscriptions)
