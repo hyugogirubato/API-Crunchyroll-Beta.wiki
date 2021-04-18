@@ -2,7 +2,7 @@ Welcome to the crunchyroll-api wiki!
 
 ## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
 * [Token](https://github.com/hyugogirubato/crunchyroll-api/wiki/Token)
-* [Accounts (Me)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Me))
+* [Accounts](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts)
 * [Accounts (Profile)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Accounts-(Profile))
 * [Subscriptions](https://github.com/hyugogirubato/crunchyroll-api/wiki/Subscriptions)
 * [Index](https://github.com/hyugogirubato/crunchyroll-api/wiki/Index)
@@ -23,5 +23,5 @@ Welcome to the crunchyroll-api wiki!
 * [Curated feeds](https://github.com/hyugogirubato/crunchyroll-api/wiki/Curated-feeds)
 * [Tenant categories](https://github.com/hyugogirubato/crunchyroll-api/wiki/Tenant-categories)
 * [Season list](https://github.com/hyugogirubato/crunchyroll-api/wiki/Season-list)
-* Search
+* [Search](https://github.com/hyugogirubato/crunchyroll-api/wiki/Search)
 
