@@ -25,4 +25,4 @@ Welcome to the crunchyroll-api wiki!
 * [Season list](https://github.com/hyugogirubato/crunchyroll-api/wiki/Season-list)
 * [Search](https://github.com/hyugogirubato/crunchyroll-api/wiki/Search)
 * Browse (Index)
-* Watchlist (Series)
+* [Watchlist (Series)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(Series))
