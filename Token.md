@@ -2,7 +2,7 @@ Get the access token.
 
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
-| HTTP| POST |  beta-api.crunchyroll.com/auth/v1/token |
+| HTTP| POST |  https://beta-api.crunchyroll.com/auth/v1/token |
 
 ## Headers
 ### Authorization  
