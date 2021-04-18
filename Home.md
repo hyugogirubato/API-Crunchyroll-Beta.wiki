@@ -16,7 +16,7 @@ Welcome to the crunchyroll-api wiki!
 * [Watchlist (List)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(List))
 * [Content reviews](https://github.com/hyugogirubato/crunchyroll-api/wiki/Content-reviews)
 * [Continue watching](https://github.com/hyugogirubato/crunchyroll-api/wiki/Continue-watching)
-* Playhead
+* [Playhead](https://github.com/hyugogirubato/crunchyroll-api/wiki/Playhead)
 * Carousel
 * Home feed
 * News feed
