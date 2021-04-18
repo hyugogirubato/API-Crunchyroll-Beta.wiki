@@ -1,4 +1,3 @@
-Get the access token.
 
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
