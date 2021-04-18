@@ -1,17 +1,27 @@
 Welcome to the crunchyroll-api wiki!
 
 ## [Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
+* Token
+* Accounts (Me)
+* Accounts (Profile)
+* Subscriptions
+* Index
+* Series
 * Seasons
 * Episodes
-* Browse
-* Series
-* Content reviews
 * Similar to
-* Continue watching
+* Up next series
+* Comments
+* Browse
 * Watchlist
-* News feed
-* Home feed
-* Curated feeds
+* Content reviews
+* Continue watching
+* Playhead
 * Carousel
-
+* Home feed
+* News feed
+* Curated feeds
+* Tenant categories
+* Season list
+* Search
 
