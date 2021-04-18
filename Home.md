@@ -18,7 +18,7 @@ Welcome to the crunchyroll-api wiki!
 * [Continue watching](https://github.com/hyugogirubato/crunchyroll-api/wiki/Continue-watching)
 * [Playhead](https://github.com/hyugogirubato/crunchyroll-api/wiki/Playhead)
 * [Carousel](https://github.com/hyugogirubato/crunchyroll-api/wiki/Carousel)
-* Home feed
+* [Home feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/Home-feed)
 * News feed
 * Curated feeds
 * Tenant categories
