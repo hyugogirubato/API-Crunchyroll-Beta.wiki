@@ -10,6 +10,7 @@ Requires a Bearer type authorization.
 ## Arguments
 ### locale
 ### n
+The limit.
 
 ## Response
 TODO: add response information
