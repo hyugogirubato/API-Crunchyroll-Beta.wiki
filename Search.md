@@ -9,7 +9,9 @@ Requires a Bearer type authorization.
 
 ## Arguments
 ### q
+The search query.
 ### n
+The limit.
 ### type
 ### locale
 
