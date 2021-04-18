@@ -13,7 +13,7 @@ Welcome to the crunchyroll-api wiki!
 * [Up next series](https://github.com/hyugogirubato/crunchyroll-api/wiki/Up-next-series)
 * [Comments](https://github.com/hyugogirubato/crunchyroll-api/wiki/Comments)
 * [Browse](https://github.com/hyugogirubato/crunchyroll-api/wiki/Browse)
-* Watchlist
+* [Watchlist (List)](https://github.com/hyugogirubato/crunchyroll-api/wiki/Watchlist-(List))
 * Content reviews
 * Continue watching
 * Playhead
