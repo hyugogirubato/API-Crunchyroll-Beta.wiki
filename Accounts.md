@@ -1,4 +1,4 @@
-Allows you to retrieve the account ID.
+
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
 | HTTP| GET |  https://beta-api.crunchyroll.com/accounts/v1/me |
