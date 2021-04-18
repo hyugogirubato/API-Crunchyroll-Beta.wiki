@@ -1,4 +1,4 @@
-Notes: 
+ 
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
 | HTTP| GET |  https://beta-api.crunchyroll.com/cms/v2/[COUNTRY]/M3/crunchyroll/series/[SERIES_ID] |
