@@ -12,6 +12,7 @@ Requires a Bearer type authorization.
 This series id.
 ### locale
 ### n
+The limit.
 
 ## Response
 TODO: add response information
