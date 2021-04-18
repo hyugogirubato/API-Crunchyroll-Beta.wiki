@@ -9,7 +9,7 @@ Welcome to the crunchyroll-api wiki!
 * [Series](https://github.com/hyugogirubato/crunchyroll-api/wiki/Series)
 * [Seasons](https://github.com/hyugogirubato/crunchyroll-api/wiki/Seasons)
 * [Episodes](https://github.com/hyugogirubato/crunchyroll-api/wiki/Episodes)
-* Similar to
+* [Similar to](https://github.com/hyugogirubato/crunchyroll-api/wiki/Similar-to)
 * Up next series
 * Comments
 * Browse
