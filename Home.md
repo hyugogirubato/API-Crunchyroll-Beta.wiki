@@ -20,7 +20,7 @@ Welcome to the crunchyroll-api wiki!
 * [Carousel](https://github.com/hyugogirubato/crunchyroll-api/wiki/Carousel)
 * [Home feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/Home-feed)
 * [News feed](https://github.com/hyugogirubato/crunchyroll-api/wiki/News-feed)
-* Curated feeds
+* [Curated feeds](https://github.com/hyugogirubato/crunchyroll-api/wiki/Curated-feeds)
 * Tenant categories
 * Season list
 * Search
