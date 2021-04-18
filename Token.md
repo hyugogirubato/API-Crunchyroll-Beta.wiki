@@ -7,6 +7,10 @@
 ### Authorization  
 Requires a Basic type authorization.
 
+## Cookies
+### session_id
+### etp_rt
+
 ## Arguments
 ### grant_type  
 Unknown.
