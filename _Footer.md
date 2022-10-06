@@ -1,2 +1,2 @@
-[Home](https://github.com/kamyroll/Kamyroll-Wiki/wiki)
-[Api](https://github.com/kamyroll/Kamyroll-Wiki/wiki/Api)
+[Home](https://github.com/hyugogirubato/crunchyroll-api/wiki)
+[Api](https://github.com/hyugogirubato/crunchyroll-api/wiki/Api)
